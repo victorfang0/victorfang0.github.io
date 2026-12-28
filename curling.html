@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSAS 2026 Curling | Victor Fang</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="back"><a href="./">Victor Fang</a></p>
+
+<h1>CSAS 2026 Curling</h1>
+<p>When a mixed doubles curling team should use its Power Play</p>
+
+<a href="curling.png"><img src="curling.png" width="1530" height="990" alt="Change in win probability, in percentage points, from using the Power Play now instead of saving it."></a>
+<p class="caption">Change in win probability, in percentage points, from using the Power Play now instead of saving it.</p>
+
+<p>In mixed doubles curling, each team can call one Power Play per game. I used 344 games from the CSAS 2026 Data Challenge to work out when it helps most.</p>
+<p>The answer is to save it for the last two ends of a close game. In the final end, it adds about 11 points of win probability when tied and 13 when down by one. Before the sixth end, using it or saving it makes almost no difference.</p>
+<p>The model works backward from the last end, so it counts the cost of not having the Power Play later. This is a corrected version of the competition entry, which had two data errors.</p>
+<p>Teams chose when to use it, and team strength is not modeled, so the gains are estimates.</p>
+</body>
+</html>

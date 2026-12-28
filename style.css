@@ -1,0 +1,10 @@
+body { margin: 0; padding: 48px 24px; max-width: 640px; background: #fff; color: #000;
+       font: 16px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -0.02em; }
+h1, h2 { font-size: inherit; margin: 0; }
+a { color: inherit; }
+ul { margin: 4px 0 28px; padding-left: 18px; }
+p { margin: 0 0 16px; }
+h1 + p { margin-top: 4px; }
+.name, .back { margin-bottom: 48px; }
+img { display: block; width: 100%; height: auto; margin-top: 28px; }
+.caption { font-size: 13px; margin: 8px 0 28px; }
