@@ -2,9 +2,11 @@ body { margin: 0 auto; padding: 48px 24px; max-width: 640px; background: #FFF7EE
        font: 16px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -0.02em; }
 h1, h2 { font-size: inherit; margin: 0; }
 a { color: inherit; }
-ul { margin: 4px 0 28px; padding: 0; list-style-position: inside; }
+ul { margin: 4px 0 28px; padding: 0; list-style: none; }
 p { margin: 0 0 16px; }
 h1 + p { margin-top: 4px; }
 .name, .back { margin-bottom: 48px; }
 img { display: block; width: 100%; height: auto; margin-top: 28px; mix-blend-mode: multiply; }
 .caption { font-size: 13px; margin: 8px 0 28px; }
+.home { box-sizing: border-box; min-height: 100vh; min-height: 100svh; max-width: 688px; display: flex; flex-direction: column; justify-content: center; }
+.home ul:last-child { margin-bottom: 0; }
