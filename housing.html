@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Housing Models | Victor Fang</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="back"><a href="./">Victor Fang</a></p>
+
+<h1>Housing Models</h1>
+<p>Testing whether one national model can predict home sizes in different cities</p>
+
+<a href="housing.png"><img src="housing.png" width="1449" height="664" alt="Typical error when predicting a home's living space. Baltimore: 427 square feet with the city's own model, 520 with the national model. New York City: 598 with its own model, 746 with the national model."></a>
+<p class="caption">Typical error (RMSE) when predicting the living space of homes the model had not seen. Shorter is better.</p>
+
+<p>I used linear regression to predict a home's living space from its bedrooms, bathrooms, price, location and the median income of its zip code. I fit one model to about 40,000 homes across the U.S., and separate ones to 738 homes in the Baltimore area and 589 in the New York City area.</p>
+<p>Local models did better. The national model's typical error was 22% larger in Baltimore and 25% larger in New York.</p>
+<p>I expected Baltimore to be easier to predict than New York. The models explained about the same share of the variation in home size, 75% and 74%, and that gap is too small to tell apart from chance.</p>
+<p>Few of the New York homes are in Manhattan. Most are in Queens, Staten Island and Brooklyn. This is a corrected version of a data science midterm.</p>
+<p>Data: American House Prices and Demographics of Top Cities, Kaggle.</p>
+</body>
+</html>
